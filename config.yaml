@@ -1,0 +1,23 @@
+environments:
+  staging:
+    base_url: "https://httpbin.org"
+    tests:
+      - name: "Health check - 200"
+        path: "/status/200"
+        method: "GET"
+        expected_status: 200
+
+      - name: "Get JSON - slideshow"
+        path: "/json"
+        method: "GET"
+        expected_status: 200
+        expected_json_keys:
+          - "slideshow"
+
+  prod:
+    base_url: "https://httpbin.org"
+    tests:
+      - name: "Prod health"
+        path: "/status/204"
+        method: "GET"
+        expected_status: 204
