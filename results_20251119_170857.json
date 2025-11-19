@@ -1,0 +1,28 @@
+[
+  {
+    "timestamp": "2025-11-19T17:08:56.720656",
+    "environment": "staging",
+    "name": "Health check - 200",
+    "path": "/status/200",
+    "method": "GET",
+    "expected_status": 200,
+    "status_code": 200,
+    "expected_json_keys": null,
+    "passed": true,
+    "error_message": null
+  },
+  {
+    "timestamp": "2025-11-19T17:08:57.245745",
+    "environment": "staging",
+    "name": "Get JSON - slideshow",
+    "path": "/json",
+    "method": "GET",
+    "expected_status": 200,
+    "status_code": 200,
+    "expected_json_keys": [
+      "slideshow"
+    ],
+    "passed": true,
+    "error_message": null
+  }
+]
